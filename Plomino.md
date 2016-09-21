@@ -11,9 +11,9 @@ You can [create specific actions](https://www.youtube.com/watch?v=Mu-yu6gJawk&fe
 - perform searches,
 - etc.
 
-You can adapt the application behaviour depending on the user access rights and roles in a very granular way.
+You can **adapt the application behaviour** depending on the user access rights and roles in a very granular way.
 
 The Plomino access control list offers five different access levels plus the ability to define specific users roles.
-Actions and forms can use hide-when formulas to dynamically change the application behaviour.
+Actions and forms can use hide-when formulas to **dynamically change the application behaviour**.
 
-You can import/export your application structure and/or your application data over HTTP between remote servers.
+You can **import/export** your application structure and/or your application data over HTTP between remote servers.
