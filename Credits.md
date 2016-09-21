@@ -1,0 +1,28 @@
+Thanks to the contributors team:
+
+- Caroline Ansaldi
+- Maxime Bouveron
+- Eric Bréhault
+- Romaric Breil
+- Mirto Silvio Busico
+- Fulvio Casali
+- Samuel Clément
+- Mickael Davis
+- Manon Girard
+- Emmanuelle Helly
+- Jean Joordan
+- Beat Keller
+- Florian Lainez
+- Julien Marinescu
+- Daniel Marks
+- Jean-Pierre Oliva
+- Mathieu Pasquet
+- Jon Pentland
+- Xavier Perrot
+- Manuele Pesenti
+- Stefano Saltannecchi
+- Martynas Storasta
+- Jakub Šváb
+- Ivan Teoh
+- Silvio Tomatis
+- Jack Ungerleider
