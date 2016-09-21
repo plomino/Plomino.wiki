@@ -2,6 +2,18 @@
 
 **With Plomino you can create your own custom applications in your Plone site directly from the Plone web interface without programming.**
 
-You can create and design forms in WYSIWYG mode
+You can [create and design forms in WYSIWYG mode](https://www.youtube.com/watch?v=ws64u2R_igg&feature=youtu.be)
 
-<iframe frameborder="0" height="315" src="http://www.youtube.com/embed/ws64u2R_igg?rel=0" width="420"></iframe>
+You can [create specific actions](https://www.youtube.com/watch?v=Mu-yu6gJawk&feature=youtu.be):
+
+- compute fields values using basic formulas,
+- send email notifications,
+- perform searches,
+- etc.
+
+You can adapt the application behaviour depending on the user access rights and roles in a very granular way.
+
+The Plomino access control list offers five different access levels plus the ability to define specific users roles.
+Actions and forms can use hide-when formulas to dynamically change the application behaviour.
+
+You can import/export your application structure and/or your application data over HTTP between remote servers.
