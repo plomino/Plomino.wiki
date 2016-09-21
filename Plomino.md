@@ -17,3 +17,11 @@ The Plomino access control list offers five different access levels plus the abi
 Actions and forms can use hide-when formulas to **dynamically change the application behaviour**.
 
 You can **import/export** your application structure and/or your application data over HTTP between remote servers.
+
+# Tutorial
+
+Creating a basic application
+
+[Part 1](https://www.youtube.com/watch?v=7rwyLv_c56g)
+
+[Part 2](https://www.youtube.com/watch?v=k_n-oNmCUFM)
