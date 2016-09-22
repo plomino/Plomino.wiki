@@ -112,4 +112,4 @@ Then we bind the form's onChange event to this function. We also insert the spin
 
     return html
 
-The entire sample can be downloaded [here](https://github.com/plomino/Plomino/blob/1.x/Products/CMFPlomino/tests/samples/auto-complete.xml) so you can import into your own Plone site and play with it.
+The entire sample can be downloaded [here](https://github.com/plomino/Plomino/blob/1.x/Products/CMFPlomino/tests/samples/jquery-example.xml) so you can import into your own Plone site and play with it.
