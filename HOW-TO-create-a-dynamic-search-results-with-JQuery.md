@@ -84,8 +84,8 @@ The search form contains editable fields for criterias (in the sample: job_skill
 
 It also contains a computed for display rich text field, named 'display_results' producing two elements:
 
-an empty <div id="result_list"> tag which content will be loaded by a JQuery call,
-a <script> tag containing the javascript code.
+an empty `<div id="result_list">` tag which content will be loaded by a JQuery call,
+a `<script>` tag containing the javascript code.
 
 This javascript code defines a function which serializes the form's inputs current values to produce the accurate query on /filteredResults/OpenBareForm (using JQuery.serialize()), then calls the resulting url, extracts the content, and inserts it in the target div tag (using JQuery.load()).
 
