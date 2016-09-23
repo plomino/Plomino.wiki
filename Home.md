@@ -27,3 +27,7 @@ Creating a basic application
 [Part 1](https://www.youtube.com/watch?v=7rwyLv_c56g)
 
 [Part 2](https://www.youtube.com/watch?v=k_n-oNmCUFM)
+
+# Documentation
+
+[https://plomino.readthedocs.io/en/latest/](https://plomino.readthedocs.io/en/latest/)
